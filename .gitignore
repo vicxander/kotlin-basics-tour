@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin compiler caches
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+out/
+
+# Machine-specific settings (SDK paths)
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
