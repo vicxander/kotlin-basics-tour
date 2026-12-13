@@ -17,6 +17,7 @@ Run the tests: open `src/test/kotlin/learn/FunctionsTest.kt` and click the green
 | File | Topics |
 |---|---|
 | `Basics.kt` | `val`/`var`, types, string templates, null safety, `if`/`when` as expressions, loops, labels |
+| `Declarations.kt` | `val` declarations for basic types, nullable, arrays, list/set/map, nested collections, `Pair`/`Triple`, your own classes, lambdas, `lazy`, `const` |
 | `ControlFlow.kt` | `if`/`else`, `when` (Kotlin's `switch`) in all its forms, `for`, `while`, `do..while`, `break`/`continue`, labels, ranges, `repeat` |
 | `Strings.kt` | concat, `joinToString`, `String.format`/`%` formatting, substring, split, replace, trim/pad, `StringBuilder`, `buildString`, raw strings, `Char`, regex |
 | `Operators.kt` | number types, conversions, arithmetic, bitwise, logical, math, `==` vs `===`, casts, `Pair`/`Triple`, `const`, `typealias` |
