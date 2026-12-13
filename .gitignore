@@ -17,3 +17,6 @@ local.properties
 # OS files
 .DS_Store
 Thumbs.db
+
+# Personal practice file
+src/main/kotlin/learn/ScratchPad.kt
